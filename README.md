@@ -9,7 +9,9 @@
 
 ## 在线体验
 
-开启 GitHub Pages 后即可直接访问：`https://<你的用户名>.github.io/christmas-wish-tree/`
+**https://fuzhishan123-web.github.io/christmas-wish-tree/**
+
+打开就能许愿，数据只存在你自己的浏览器里。
 
 ## 功能
 
