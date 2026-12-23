@@ -13,6 +13,21 @@
 
 打开就能许愿，数据只存在你自己的浏览器里。
 
+## 下载桌面版（Windows）
+
+不想开浏览器？下载桌面常驻版，半透明铺满桌面，可以一边用电脑一边看雪。
+
+**[⬇ 下载 Christmas Wish Tree 桌面版](https://github.com/fuzhishan123-web/christmas-wish-tree/releases/latest)**
+
+1. 下载 `christmas-tree-desktop-win64.zip`，解压到任意位置（建议非 C 盘）
+2. 双击 `ChristmasTree.exe` —— **第一次运行会自动在桌面创建「圣诞许愿树」快捷方式**，之后点图标即可
+3. 若提示「已保护你的电脑」，点「更多信息 → 仍要运行」（本版未签名）
+
+快捷键：`Ctrl+Alt+J` 鼠标穿透 · `Ctrl+Alt+H` 隐藏/显示 · `Ctrl+Alt+F` 放烟花。
+系统要求 Windows 10/11 64 位。
+
+macOS 用户请直接用上面的网页版（Chrome/Edge 可「安装此站点为应用」）。
+
 ## 功能
 
 - **粒子圣诞树**：约 20 万粒子构成 11 层枝浪，42 条枝条撑起轮廓，外层包一条连续螺旋光带
